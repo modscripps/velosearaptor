@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: velosearaptor
+abstract: "Python functions for interfacing with RDI ADCP data, based on pycurrents."
+type: software
+authors:
+  - given-names: Gunnar
+    family-names: Voet
+    email: gvoet@ucsd.edu
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+    orcid: "https://orcid.org/0000-0003-1975-186X"
+  - given-names: Jesse
+    family-names: Cusack
+    orcid: "https://orcid.org/0000-0003-2065-4397"
+    affiliation: "Oregon State University"
+version: "0.4.0"
+date-released: "2026-12-11"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/modscripps/velosearaptor"
+url: "https://github.com/modscripps/velosearaptor"
+keywords:
+  - oceanography
+  - physical-oceanography
+  - adcp
+# After the first Zenodo release, add the concept DOI (resolves to the latest
+# version) so the citation never goes stale:
+# doi: "10.5281/zenodo.XXXXXXX"
