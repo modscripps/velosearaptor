@@ -17,6 +17,6 @@ __email__ = "gvoet@ucsd.edu"
 # so a file produced from an untagged commit has to stay distinguishable from
 # one produced from the release. Drop the suffix in both files in the release
 # commit, then reopen the next `.dev0` after tagging.
-__version__ = "0.4.0"
+__version__ = "0.5.0.dev0"
 
 from . import adcp, io, madcp, tools
