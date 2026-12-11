@@ -1,13 +1,15 @@
 ## History
 
-### v0.4.0 (2026 December)
+### v0.5.0 (unreleased)
 
 <!-- Subsection order, matching v0.3.0 and v0.2.0: New Features, Breaking
 Changes, Bug Fixes, Documentation, Internal Changes. Add only the subsections
 this release needs.
 
-Everything below the v0.3.0 heading is released and tagged. Do not edit it;
+Everything below the v0.4.0 heading is released and tagged. Do not edit it;
 new entries belong here. -->
+
+### v0.4.0 (2026 December)
 
 #### New Features
 - Attitude and beam correlation in `velosearaptor.madcp.ProcessADCP.average_ensembles` ([gunnarvoet/motive-mooring-proc#51](https://github.com/gunnarvoet/motive-mooring-proc/issues/51)). Per averaging interval the output carries `heading` (vector mean of the per-ping compass heading, in [0, 360), without declination), `heading_std` (circular standard deviation, `sqrt(-2 ln R)` in degrees), `pitch`, `roll` (means) and `pitch_std`, `roll_std` (standard deviations), all float32 on `time`, and `cor`, the correlation averaged over the beams in the velocity solution (the `ibad` beam left out, as `_cell_flag` leaves it out) and over the pings, regridded onto the depth axis in the same `interp1` call as `amp`, float32 on `(depth, time)` or `(z, time)`. Entries for the seven names in `velosearaptor.io.cf_conventions` carry units and long names. Only `average_ensembles` and `_regrid_enu_amp` change; `burst_average_ensembles` and `process_pings` are untouched. The pinned-output manifest gained the seven variables on the `average_ensembles` configuration; no existing checksum or attribute moved (267 added lines, none removed, in `tests/data/pinned_output.json`).

@@ -1,6 +1,8 @@
 velosearaptor
 =============
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097907.svg)](https://doi.org/10.5281/zenodo.25097907)
+
 Library of python modules for reading and processing raw RDI Teledyne ADCP data. The code interfaces the UH package [pycurrents](https://currents.soest.hawaii.edu/git/uh-currents-group/shipboard-adcp/pycurrents) and its `Multiread` for efficient reading of raw ADCP data.
 
 `velosearaptor.io` provides convenience functions for reading raw data either into an `xarray.Dataset` or into the output structure format provided by the UH software package.

@@ -22,6 +22,5 @@ keywords:
   - oceanography
   - physical-oceanography
   - adcp
-# After the first Zenodo release, add the concept DOI (resolves to the latest
-# version) so the citation never goes stale:
-# doi: "10.5281/zenodo.XXXXXXX"
+# Concept DOI (resolves to the latest version) so the citation never goes stale:
+doi: "10.5281/zenodo.25097907"
